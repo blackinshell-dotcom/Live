@@ -1,0 +1,5 @@
+{
+  "name": "Interval Beeper",
+  "description": "A simple utility that plays a beep sound every 30 minutes to help you stay mindful of time.",
+  "requestFramePermissions": []
+}
